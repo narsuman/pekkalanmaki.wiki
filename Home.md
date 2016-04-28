@@ -1,6 +1,8 @@
 Welcome to the pekkalanmaki wiki!
 
-Pekkalanmaki 
+Kintaus/ Pekkalanmaki 
+
+Pekkalanmäen yksityistie
 
 [Kokoukset 2016](agenda_26052016)
 
